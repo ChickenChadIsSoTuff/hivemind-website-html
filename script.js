@@ -39,7 +39,7 @@ form.addEventListener('submit', (event) => {
     return;
   }
 
-  if (TEAM_EMAIL.includes('REPLACE_WITH')) {
+  if (TEAM_EMAIL.includes('dominichotchner@gmail.com')) {
     status.textContent = 'The form is ready, but the team email has not been configured yet. Update TEAM_EMAIL in script.js before publishing.';
     return;
   }
